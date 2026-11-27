@@ -20,6 +20,17 @@ interface CertificationItem {
 const certifications: CertificationItem[] = [
   {
     id: 1,
+    title: "2nd Place - MAKE IT FEST III Mini Hackathon",
+    issuer: "Himpunan Mahasiswa Informatika (HIMATIF), Universitas Samudra",
+    date: "Nov 2026",
+    type: "Award",
+    description:
+      "Juara 2 Mini Hackathon MAKE IT FEST III bersama Team Komitpnl dengan tema \"HACK THE REAL WORLD: Turning Real Problems into Digital Solutions\". Tim membangun SIGAP, sistem deteksi jatuh berbasis CCTV dan computer vision untuk monitoring keselamatan real-time serta respons darurat yang lebih cepat.",
+    image: "/certificate/sertifikat-juara2-makeitfest.png",
+    skills: ["Computer Vision", "Artificial Intelligence (AI)", "Software Engineering"],
+  },
+  {
+    id: 2,
     title: "Certified Blue Team Fundamentals (BTF)",
     issuer: "CyberWarFare Labs",
     date: "Nov 2026",
@@ -31,7 +42,7 @@ const certifications: CertificationItem[] = [
     skills: ["Security Operations", "Cyber Threat Hunting (CTH)"],
   },
   {
-    id: 2,
+    id: 3,
     title: "Certified Cyber Security Analyst (C3SA)",
     issuer: "CyberWarFare Labs",
     date: "Nov 2026",
@@ -42,7 +53,7 @@ const certifications: CertificationItem[] = [
     skills: ["Threat Detection", "Network Security"],
   },
   {
-    id: 3,
+    id: 4,
     title: "Mastering Model Mechanics",
     issuer: "Mercor",
     date: "Oct 2026",
@@ -54,7 +65,7 @@ const certifications: CertificationItem[] = [
     skills: ["Prompt Engineering", "Large Language Models (LLM)"],
   },
   {
-    id: 4,
+    id: 5,
     title: "Introduction to Agents",
     issuer: "Mercor",
     date: "Oct 2026",
@@ -66,7 +77,7 @@ const certifications: CertificationItem[] = [
     skills: ["AI Agents", "Artificial Intelligence (AI)"],
   },
   {
-    id: 5,
+    id: 6,
     title: "Scientific Computing with Python",
     issuer: "freeCodeCamp",
     date: "Jun 2026",
@@ -77,7 +88,7 @@ const certifications: CertificationItem[] = [
     skills: ["Python", "Computer Science"],
   },
   {
-    id: 6,
+    id: 7,
     title: "Learn Basic AI",
     issuer: "Dicoding Indonesia",
     date: "Feb 2026",
@@ -88,7 +99,7 @@ const certifications: CertificationItem[] = [
     skills: ["Machine Learning", "Artificial Intelligence (AI)"],
   },
   {
-    id: 7,
+    id: 8,
     title: "1st Place - National Science Olympiad (OSN) in Informatics",
     issuer: "Kementerian Pendidikan dan Kebudayaan (Ministry of Education and Culture Republic of Indonesia)",
     date: "Apr 2024",

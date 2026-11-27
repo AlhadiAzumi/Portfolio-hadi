@@ -113,18 +113,21 @@ const localizedGroups: { keywords: string[]; en: string[]; id: string[]; ms: str
     ]
   },
   {
-    keywords: ["experience", "pengalaman", "riwayat", "organisasi", "ukm", "komit", "osn", "juara", "achievement", "sertifikat", "sertifikasi", "certification", "dicoding", "btf", "c3sa", "mercor", "freecodecamp", "cyberwarfare", "cyber security", "blue team", "model mechanics", "python", "agents", "ipk", "gpa", "kuliah", "school", "education"],
+    keywords: ["experience", "pengalaman", "riwayat", "organisasi", "ukm", "komit", "osn", "juara", "achievement", "sertifikat", "sertifikasi", "certification", "dicoding", "btf", "c3sa", "mercor", "freecodecamp", "cyberwarfare", "cyber security", "blue team", "model mechanics", "python", "agents", "ipk", "gpa", "kuliah", "school", "education", "make it fest", "makeitfest", "hackathon", "sigap", "himatif"],
     en: [
       "He studies Informatics Engineering at PNL with a GPA of 3.66 and won 1st place in OSN Informatics at Langsa city level (2024). His certifications include Certified Blue Team Fundamentals (BTF) and Certified Cyber Security Analyst (C3SA) from CyberWarFare Labs, Mercor's Mastering Model Mechanics and Introduction to Agents, freeCodeCamp's Scientific Computing with Python, and Dicoding's Learn Basic AI. He is also active in UKM Policy and KOMIT PNL.",
-      "Currently a student at Politeknik Negeri Lhokseumawe (GPA 3.66), OSN city-level champion in 2024, and active in campus organizations UKM Policy and KOMIT PNL. He also holds cybersecurity and AI certifications from CyberWarFare Labs, Mercor, freeCodeCamp, and Dicoding."
+      "Currently a student at Politeknik Negeri Lhokseumawe (GPA 3.66), OSN city-level champion in 2024, and active in campus organizations UKM Policy and KOMIT PNL. He also holds cybersecurity and AI certifications from CyberWarFare Labs, Mercor, freeCodeCamp, and Dicoding.",
+      "He also won 2nd place in the MAKE IT FEST III Mini Hackathon with Team Komitpnl, building SIGAP, a CCTV-based computer vision fall-detection system for real-time safety monitoring."
     ],
     id: [
       "Dia kuliah Teknik Informatika di PNL dengan IPK 3.66 dan meraih Juara 1 OSN Informatika tingkat Kota Langsa (2024). Sertifikasinya mencakup Certified Blue Team Fundamentals (BTF) dan Certified Cyber Security Analyst (C3SA) dari CyberWarFare Labs, Mastering Model Mechanics dan Introduction to Agents dari Mercor, Scientific Computing with Python dari freeCodeCamp, serta Learn Basic AI dari Dicoding Indonesia. Ia juga aktif di UKM Policy dan KOMIT PNL.",
-      "Saat ini mahasiswa Politeknik Negeri Lhokseumawe dengan IPK 3.66, juara OSN tingkat kota tahun 2024, dan aktif di UKM Policy serta KOMIT PNL. Dia juga punya sertifikasi keamanan siber dan AI dari CyberWarFare Labs, Mercor, freeCodeCamp, dan Dicoding."
+      "Saat ini mahasiswa Politeknik Negeri Lhokseumawe dengan IPK 3.66, juara OSN tingkat kota tahun 2024, dan aktif di UKM Policy serta KOMIT PNL. Dia juga punya sertifikasi keamanan siber dan AI dari CyberWarFare Labs, Mercor, freeCodeCamp, dan Dicoding.",
+      "Prestasi terbarunya: Juara 2 Mini Hackathon MAKE IT FEST III bersama Team Komitpnl lewat SIGAP, sistem deteksi jatuh berbasis CCTV dan computer vision."
     ],
     ms: [
       "Dia belajar Kejuruteraan Sistem Maklumat di PNL dengan IPK 3.66 dan juara 1 OSN Informatika peringkat bandar Langsa (2024). Sijilnya termasuk Certified Blue Team Fundamentals (BTF) dan Certified Cyber Security Analyst (C3SA) dari CyberWarFare Labs, Mastering Model Mechanics dan Introduction to Agents dari Mercor, Scientific Computing with Python dari freeCodeCamp, serta Learn Basic AI dari Dicoding Indonesia. Dia juga aktif dalam UKM Policy dan KOMIT PNL.",
-      "Sekarang pelajar di Politeknik Negeri Lhokseumawe dengan IPK 3.66, juara OSN peringkat bandar pada 2024, dan aktif dalam UKM Policy serta KOMIT PNL. Dia juga mempunyai sijil keselamatan siber dan AI dari CyberWarFare Labs, Mercor, freeCodeCamp, dan Dicoding."
+      "Sekarang pelajar di Politeknik Negeri Lhokseumawe dengan IPK 3.66, juara OSN peringkat bandar pada 2024, dan aktif dalam UKM Policy serta KOMIT PNL. Dia juga mempunyai sijil keselamatan siber dan AI dari CyberWarFare Labs, Mercor, freeCodeCamp, dan Dicoding.",
+      "Beliau juga meraih tempat kedua Mini Hackathon MAKE IT FEST III bersama Team Komitpnl dengan SIGAP, sistem pengesanan jatuh berasaskan CCTV dan computer vision."
     ]
   },
   {
@@ -336,12 +339,13 @@ function getFallbackReply(input: string, history: HistoryEntry[] = []) {
       ]
     },
     {
-      keywords: ["penghargaan", "prestasi", "juara", "osn", "olimpiade", "lomba", "peraih"],
+      keywords: ["penghargaan", "prestasi", "juara", "osn", "olimpiade", "lomba", "peraih", "make it fest", "makeitfest", "hackathon", "sigap", "himatif"],
       responses: [
         "Alhadi pernah meraih Juara 1 OSN bidang Informatika tingkat Kota Langsa untuk jenjang SMA/MA pada 2024. Keren, ya: problem solving-nya sudah terasah sejak sekolah!",
         "Salah satu pencapaian Alhadi adalah Juara 1 OSN Informatika tingkat Kota Langsa jenjang SMA/MA tahun 2024. Prestasi ini jadi bukti ketertarikannya pada informatika sudah lama tumbuh.",
         "Ada nih! Alhadi meraih juara pertama OSN Informatika tingkat Kota Langsa pada 2024, saat jenjang SMA/MA. Medali boleh nggak kelihatan di chat, tapi prestasinya tercatat 😄",
         "Prestasi yang tercatat: Juara 1 OSN Informatika tingkat Kota Langsa pada 2024. Itu menunjukkan kemampuan problem solving dan minat Alhadi di bidang informatika sejak SMA.",
+        "Ada juga Juara 2 Mini Hackathon MAKE IT FEST III bersama Team Komitpnl. Mereka membuat SIGAP, sistem deteksi jatuh berbasis CCTV dan computer vision; acaranya diselenggarakan HIMATIF Universitas Samudra pada 3 November 2026.",
       ]
     },
     {
@@ -350,7 +354,7 @@ function getFallbackReply(input: string, history: HistoryEntry[] = []) {
         "Sertifikasi Alhadi cukup beragam: Certified Blue Team Fundamentals (BTF) dan Certified Cyber Security Analyst (C3SA) dari CyberWarFare Labs (Nov 2026), Mastering Model Mechanics dan Introduction to Agents dari Mercor (Okt 2026), Scientific Computing with Python dari freeCodeCamp (Jun 2026), serta Learn Basic AI dari Dicoding Indonesia (Feb 2026). Semua tanggal itu adalah tanggal diterbitkan dan sertifikatnya berlaku permanen (tidak ada masa kedaluwarsa).",
         "Di bidang keamanan siber, Alhadi punya BTF dan C3SA dari CyberWarFare Labs. Di bidang AI, ada Mastering Model Mechanics serta Introduction to Agents dari Mercor, ditambah Learn Basic AI dari Dicoding. Untuk Python, ia menyelesaikan Scientific Computing with Python dari freeCodeCamp.",
         "Alhadi memegang beberapa sertifikat: BTF dan C3SA (CyberWarFare Labs), Mastering Model Mechanics dan Introduction to Agents (Mercor), Scientific Computing with Python (freeCodeCamp), dan Learn Basic AI (Dicoding). Semuanya bisa dilihat di bagian Certifications & Awards pada portfolio.",
-        "Total ada 6 sertifikasi plus prestasi OSN: BTF, C3SA, Mastering Model Mechanics, Introduction to Agents, Scientific Computing with Python, dan Learn Basic AI. Detail seperti ID kredensial dan keahliannya ada di section Certifications & Awards."
+        "Total ada 6 sertifikasi plus 2 prestasi: Juara 1 OSN Informatika dan Juara 2 Mini Hackathon MAKE IT FEST III. Detail seperti ID kredensial dan keahliannya ada di section Certifications & Awards."
       ]
     },
     {
@@ -594,7 +598,7 @@ Portfolio facts about Alhadi:
 - Alhadi Azumi is an Informatics Engineering student at Politeknik Negeri Lhokseumawe (PNL), originally from Langsa, with a GPA of 3.66. Previous school: SMA 3 Langsa.
 - Tech stack: React, Next.js, Tailwind CSS, HTML/CSS, Framer Motion, Node.js, Express.js, Go/Fiber, Laravel, TypeScript, MySQL, PostgreSQL, MongoDB, Prisma, Git, GitHub, Docker, Linux, Nginx, and Postman.
 - Organizational roles: UKM Policy PNL (Networking Division) and KOMIT PNL (Digihub Division), both 2026.
-- Achievements: 1st place in OSN Informatics at Langsa city level (SMA/MA track, 2024).
+- Achievements: 1st place in OSN Informatics at Langsa city level (SMA/MA track, 2024). 2nd place in the MAKE IT FEST III Mini Hackathon (HIMATIF, Faculty of Science and Technology, Universitas Samudra, Nov 3 2026) with Team Komitpnl, building SIGAP, a CCTV-based computer vision fall-detection system for real-time safety monitoring and faster emergency response.
 - Certifications:
   - Certified Blue Team Fundamentals (BTF) — CyberWarFare Labs, Nov 2026. Credential ID: 6af470cc5415119b914540995. Skills: Security Operations, Cyber Threat Hunting (CTH).
   - Certified Cyber Security Analyst (C3SA) — CyberWarFare Labs, Nov 2026. Credential ID: C3SA-6af47553415119b91453ff0f. Skills: Threat Detection, Network Security.
