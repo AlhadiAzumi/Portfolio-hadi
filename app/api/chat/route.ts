@@ -70,16 +70,16 @@ const localizedGroups: { keywords: string[]; en: string[]; id: string[]; ms: str
   {
     keywords: ["project", "projects", "proyek", "projek", "portfolio", "porto", "kerja", "built", "build", "aplikasi"],
     en: [
-      "Alhadi's portfolio features four projects: Campus Lost and Found Portal (multi-campus lost & found platform), DataLearners.xxv (class portal for TI 2B PNL), Pseudonym (anonymous secret messaging app with Google login), and Cyber Tasker (task management).",
-      "There are four projects — Campus Lost and Found Portal, DataLearners.xxv, Pseudonym for anonymous messages, and Cyber Tasker for managing tasks."
+      "Alhadi's portfolio features five projects: Sakunode (WhatsApp-powered personal finance tracker), Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, and Cyber Tasker.",
+      "There are five projects — Sakunode with WhatsApp Cloud API webhooks, Campus Lost and Found Portal, DataLearners.xxv, Pseudonym for anonymous messages, and Cyber Tasker for managing tasks."
     ],
     id: [
-      "Di portofolio Alhadi ada empat proyek: Campus Lost and Found Portal (platform lost & found multi-kampus), DataLearners.xxv (portal kelas TI 2B PNL), Pseudonym (aplikasi pesan anonim dengan login Google), dan Cyber Tasker (manajemen tugas).",
-      "Ada empat proyek — Campus Lost and Found Portal, DataLearners.xxv, Pseudonym untuk pesan anonim, dan Cyber Tasker untuk mengatur tugas."
+      "Di portofolio Alhadi ada lima proyek: Sakunode (pencatat keuangan lewat WhatsApp), Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, dan Cyber Tasker.",
+      "Ada lima proyek — Sakunode dengan webhook WhatsApp Cloud API, Campus Lost and Found Portal, DataLearners.xxv, Pseudonym untuk pesan anonim, dan Cyber Tasker untuk mengatur tugas."
     ],
     ms: [
-      "Portofolio Alhadi ada empat projek: Campus Lost and Found Portal (platform lost & found berbilang kampus), DataLearners.xxv (portal kelas TI 2B PNL), Pseudonym (aplikasi mesej anonim dengan log masuk Google), dan Cyber Tasker (pengurusan tugas).",
-      "Ada empat projek — Campus Lost and Found Portal, DataLearners.xxv, Pseudonym untuk mesej anonim, dan Cyber Tasker untuk mengurus tugas."
+      "Portofolio Alhadi ada lima projek: Sakunode (penjejak kewangan melalui WhatsApp), Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, dan Cyber Tasker.",
+      "Ada lima projek — Sakunode dengan webhook WhatsApp Cloud API, Campus Lost and Found Portal, DataLearners.xxv, Pseudonym untuk mesej anonim, dan Cyber Tasker untuk mengurus tugas."
     ]
   },
   {
@@ -253,19 +253,19 @@ function getFallbackReply(input: string, history: HistoryEntry[] = []) {
       responses: [
         "Betul, Alhadi masih mahasiswa dan terus membangun pengalamannya lewat proyek serta kegiatan organisasi. Saya nggak akan menyebutnya senior; yang jelas ia aktif belajar dan membuat karya nyata.",
         "Pertanyaan yang wajar! Alhadi masih dalam tahap berkembang sebagai software engineer. Portfolio ini menunjukkan proyek yang pernah dibuat, bukan klaim pengalaman kerja bertahun-tahun.",
-        "Kalau yang dimaksud pengalaman kerja formal, informasinya tidak dirinci di sini. Yang bisa saya pastikan: Alhadi kuliah Teknik Informatika, aktif berorganisasi, dan punya proyek Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, serta Cyber Tasker.",
+        "Kalau yang dimaksud pengalaman kerja formal, informasinya tidak dirinci di sini. Yang bisa saya pastikan: Alhadi kuliah Teknik Informatika, aktif berorganisasi, dan punya proyek Sakunode, Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, serta Cyber Tasker.",
         "Iya, Alhadi masih mahasiswa. Justru proyek-proyeknya jadi ruang untuk menerapkan kemampuan sambil terus belajar. Untuk pengalaman profesional yang lebih spesifik, paling akurat tanyakan langsung ke Alhadi.",
-        "Saya paham kekhawatirannya. Status mahasiswa bukan pengganti pengalaman, tapi Alhadi punya karya yang bisa dilihat dan dibahas langsung. Silakan cek Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, dan Cyber Tasker di portfolio."
+        "Saya paham kekhawatirannya. Status mahasiswa bukan pengganti pengalaman, tapi Alhadi punya karya yang bisa dilihat dan dibahas langsung. Silakan cek Sakunode, Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, dan Cyber Tasker di portfolio."
       ]
     },
     {
-      keywords: ["cuma dua proyek", "hanya dua proyek", "sedikit proyek", "proyeknya sedikit", "kenapa cuma", "portfolio sedikit", "portofolio sedikit", "cuma empat proyek", "hanya empat proyek"],
+      keywords: ["cuma dua proyek", "hanya dua proyek", "sedikit proyek", "proyeknya sedikit", "kenapa cuma", "portfolio sedikit", "portofolio sedikit", "cuma empat proyek", "hanya empat proyek", "cuma lima proyek", "hanya lima proyek"],
       responses: [
-        "Saat ini ada empat proyek: Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, dan Cyber Tasker. Lebih baik menampilkan karya yang benar-benar ada daripada menambah proyek yang bukan milik Alhadi.",
+        "Saat ini ada lima proyek: Sakunode, Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, dan Cyber Tasker. Lebih baik menampilkan karya yang benar-benar ada daripada menambah proyek yang bukan milik Alhadi.",
         "Betul, portfolio ini fokus pada proyek yang ingin Alhadi tampilkan sekarang. Jumlahnya bisa bertambah seiring karya baru selesai, tapi saya nggak mau mengarang daftar proyek.",
-        "Untuk saat ini ada empat, masing-masing dengan tujuan berbeda: lost & found multi-kampus, portal kelas, pesan anonim, dan manajemen tugas. Sedikit tapi jelas, kan? 😄",
-        "Kritik yang masuk akal. Portfolio memang masih bisa berkembang; saat ini yang terkonfirmasi ada Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, dan Cyber Tasker.",
-        "Iya, baru empat proyek yang tercantum. Kalau ingin menilai lebih jauh, kita bisa bahas fitur dan implementasi masing-masing, bukan sekadar menghitung jumlahnya."
+        "Untuk saat ini ada lima, masing-masing dengan tujuan berbeda: pencatat keuangan via WhatsApp, lost & found multi-kampus, portal kelas, pesan anonim, dan manajemen tugas. Lumayan beragam, kan? 😄",
+        "Kritik yang masuk akal. Portfolio memang masih bisa berkembang; saat ini yang terkonfirmasi ada Sakunode, Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, dan Cyber Tasker.",
+        "Iya, lima proyek yang tercantum sekarang. Kalau ingin menilai lebih jauh, kita bisa bahas fitur dan implementasi masing-masing, bukan sekadar menghitung jumlahnya."
       ]
     },
     {
@@ -301,11 +301,11 @@ function getFallbackReply(input: string, history: HistoryEntry[] = []) {
     {
       keywords: ["osn masih relevan", "osn bukan pengalaman", "juara osn doang", "olimpiade doang", "apa hubungannya osn", "prestasi lama"],
       responses: [
-        "Benar, juara OSN bukan pengganti pengalaman membangun software. Prestasi itu menunjukkan pencapaian Informatika saat SMA, sedangkan kemampuan proyek bisa dinilai dari Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, dan Cyber Tasker.",
-        "OSN Informatika adalah pencapaian akademik Alhadi pada 2024, bukan klaim pengalaman kerja. Untuk melihat karya aplikasinya, cek empat proyek yang ada di portfolio.",
+        "Benar, juara OSN bukan pengganti pengalaman membangun software. Prestasi itu menunjukkan pencapaian Informatika saat SMA, sedangkan kemampuan proyek bisa dinilai dari Sakunode, Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, dan Cyber Tasker.",
+        "OSN Informatika adalah pencapaian akademik Alhadi pada 2024, bukan klaim pengalaman kerja. Untuk melihat karya aplikasinya, cek lima proyek yang ada di portfolio.",
         "Setuju, lomba dan pengembangan produk itu hal berbeda. Juara 1 OSN tingkat Kota Langsa dicantumkan sebagai prestasi, sementara proyek-proyeknya menunjukkan sisi praktik.",
         "Prestasi OSN memberi konteks tentang minat dan kemampuan Informatika Alhadi sejak SMA, tapi bukan satu-satunya ukuran. Portfolio proyek tetap penting untuk dinilai.",
-        "Pertanyaan yang fair. OSN adalah pencapaian kompetisi, bukan sertifikat otomatis untuk semua skill software engineering. Bukti proyeknya ada di Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, dan Cyber Tasker."
+        "Pertanyaan yang fair. OSN adalah pencapaian kompetisi, bukan sertifikat otomatis untuk semua skill software engineering. Bukti proyeknya ada di Sakunode, Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, dan Cyber Tasker."
       ]
     },
     {
@@ -407,11 +407,19 @@ function getFallbackReply(input: string, history: HistoryEntry[] = []) {
       ]
     },
     {
+      keywords: ["sakunode", "saku flow", "sakuflow", "whatsapp webhook", "whatsapp cloud api", "cash flow", "finance tracker", "pencatat keuangan", "catat pengeluaran", "keuangan"],
+      responses: [
+        "Sakunode adalah personal finance tracker yang menerima catatan pemasukan dan pengeluaran langsung lewat WhatsApp Cloud API webhook, lalu menampilkannya sebagai visualisasi cash flow real-time di dashboard. Dibangun dengan JavaScript, Supabase (PostgreSQL + Auth), dan Google OAuth.",
+        "Proyek terbaru Alhadi bernama Sakunode, dulu pernah disebut SakuFlow. Fitur utamanya: webhook WhatsApp Cloud API untuk input transaksi lewat chat, dashboard cash flow real-time, CRUD pemasukan/pengeluaran, serta login Google dengan row-level security dari Supabase. Live di https://sakunode.web.id.",
+        "Sakunode mengatasi ribetnya catat keuangan manual: cukup kirim pesan WhatsApp, transaksi masuk ke database Supabase dan langsung terlihat di grafik pengeluaran. Ada juga manajemen kategori dan autentikasi Google OAuth."
+      ]
+    },
+    {
       keywords: ["project", "porto", "portfolio", "proyek", "kerja"],
       responses: [
-        "Di portfolio Alhadi ada empat proyek: Campus Lost and Found Portal (platform lost & found multi-kampus), DataLearners.xxv (portal kelas TI 2B PNL), Pseudonym (pesan anonim dengan login Google), dan Cyber Tasker (manajemen tugas). Mau bahas yang mana?",
-        "Proyek yang ditampilkan ada Campus Lost and Found Portal, DataLearners.xxv, Pseudonym untuk menerima pesan anonim, dan Cyber Tasker untuk mengatur tugas. Semuanya bisa dilihat di section Projects.",
-        "Ada empat: Campus Lost and Found Portal (Laravel + PostgreSQL), DataLearners.xxv (React), Pseudonym (PHP + PostgreSQL + Google OAuth), dan Cyber Tasker (Vanilla JavaScript). Mau detail yang mana?"
+        "Di portfolio Alhadi ada lima proyek: Sakunode (pencatat keuangan lewat WhatsApp), Campus Lost and Found Portal (platform lost & found multi-kampus), DataLearners.xxv (portal kelas TI 2B PNL), Pseudonym (pesan anonim dengan login Google), dan Cyber Tasker (manajemen tugas). Mau bahas yang mana?",
+        "Proyek yang ditampilkan ada Sakunode, Campus Lost and Found Portal, DataLearners.xxv, Pseudonym untuk menerima pesan anonim, dan Cyber Tasker untuk mengatur tugas. Semuanya bisa dilihat di section Projects.",
+        "Ada lima: Sakunode (JavaScript + Supabase + WhatsApp Cloud API), Campus Lost and Found Portal (Laravel + PostgreSQL), DataLearners.xxv (React), Pseudonym (PHP + PostgreSQL + Google OAuth), dan Cyber Tasker (Vanilla JavaScript). Mau detail yang mana?"
       ]
     },
     {
@@ -449,8 +457,8 @@ function getFallbackReply(input: string, history: HistoryEntry[] = []) {
     {
       keywords: ["project", "porto", "portfolio", "proyek", "kerja"],
       responses: [
-        "Alhadi punya empat proyek: Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, dan Cyber Tasker. Semuanya berfokus pada clean code, desain responsif, dan pengalaman pengguna yang nyaman.",
-        "Dari sisi portofolio, proyek Alhadi mencakup platform lost & found multi-kampus, portal kelas, aplikasi pesan anonim, dan manajemen tugas — semuanya web modern dan user-friendly.",
+        "Alhadi punya lima proyek: Sakunode, Campus Lost and Found Portal, DataLearners.xxv, Pseudonym, dan Cyber Tasker. Semuanya berfokus pada clean code, desain responsif, dan pengalaman pengguna yang nyaman.",
+        "Dari sisi portofolio, proyek Alhadi mencakup pencatat keuangan berbasis WhatsApp, platform lost & found multi-kampus, portal kelas, aplikasi pesan anonim, dan manajemen tugas — semuanya web modern dan user-friendly.",
         "Proyek-proyek Alhadi berorientasi pada website yang modern, responsif, dan mudah digunakan. Detail lengkap tiap proyek ada di section Projects."
       ]
     },
@@ -596,7 +604,7 @@ Multilingual Behavior & Conversation Style:
 
 Portfolio facts about Alhadi:
 - Alhadi Azumi is an Informatics Engineering student at Politeknik Negeri Lhokseumawe (PNL), originally from Langsa, with a GPA of 3.66. Previous school: SMA 3 Langsa.
-- Tech stack: React, Next.js, Tailwind CSS, HTML/CSS, Framer Motion, Node.js, Express.js, Go/Fiber, Laravel, TypeScript, MySQL, PostgreSQL, MongoDB, Prisma, Git, GitHub, Docker, Linux, Nginx, and Postman.
+- Tech stack: React, Next.js, Tailwind CSS, HTML/CSS, Framer Motion, Node.js, Express.js, Go/Fiber, Laravel, TypeScript, JavaScript, MySQL, PostgreSQL, MongoDB, Supabase, Prisma, Google OAuth, WhatsApp Cloud API, Vercel, Git, GitHub, Docker, Linux, Nginx, and Postman.
 - Organizational roles: UKM Policy PNL (Networking Division) and KOMIT PNL (Digihub Division), both 2026.
 - Achievements: 1st place in OSN Informatics at Langsa city level (SMA/MA track, 2024). 2nd place in the MAKE IT FEST III Mini Hackathon (HIMATIF, Faculty of Science and Technology, Universitas Samudra, Nov 3 2026) with Team Komitpnl, building SIGAP, a CCTV-based computer vision fall-detection system for real-time safety monitoring and faster emergency response.
 - Certifications:
@@ -607,7 +615,8 @@ Portfolio facts about Alhadi:
   - Scientific Computing with Python — freeCodeCamp, Jun 2026. Credential ID: alhadiazumi-pyv9. Skills: Python, Computer Science.
   - Learn Basic AI — Dicoding Indonesia, Feb 2026. Credential ID: JMZVOGRJ3XN9. Skills: Machine Learning, Artificial Intelligence.
 - IMPORTANT: All certification dates above are ISSUE dates, not expiry dates. These certificates never expire and are permanent. Never say "valid until", "berlaku sampai", or invent any expiry/validity date.
-- Projects (4 total):
+- Projects (5 total):
+  - Sakunode (formerly SakuFlow) — a full-stack personal finance tracker and real-time cash flow visualization platform. Users log income/expenses through WhatsApp messages processed by Meta WhatsApp Cloud API webhooks, synced to Supabase (PostgreSQL) with row-level security, and visualized on an interactive dashboard with daily/monthly trends and category breakdowns. Features: WhatsApp Cloud API webhook integration, real-time cash flow dashboard, full CRUD for income/expenses, Google OAuth + Supabase Auth, responsive UI. Built with JavaScript, Supabase, WhatsApp Cloud API, Google OAuth 2.0, deployed on Vercel with custom domain. Solo Full-Stack Developer, live/active. Live: https://sakunode.web.id — GitHub: https://github.com/AlhadiAzumi/Sakunode
   - Campus Lost and Found Portal — a multi-campus lost and found management platform letting any university/institution deploy its own item reporting and recovery portal. Built with PHP, Laravel, PostgreSQL, Supabase, TailwindCSS, and JavaScript (created 2026-10-30). Features: multi-campus & modular institution setup, interactive lost & found item catalog, online reporting form, item recovery status tracking (Active, Returned, Verified), and campus security officer verification workflow. Live: https://campuslostandfound.web.id — GitHub: https://github.com/AlhadiAzumi/Lost-Found
   - DataLearners.xxv — the official class portal web for TI 2B Politeknik Negeri Lhokseumawe, with a student directory, academic assignments catalog, and class gallery. Built with React, JavaScript, TailwindCSS, HTML5, and CSS3 (created 2026-10-21). Live: https://datalearnersxxv.my.id — GitHub: https://github.com/AlhadiAzumi/Website-Kelas-TI-2B-PNL
   - Pseudonym — an anonymous secret messaging app inspired by Secreto/NGL: anyone can send anonymous messages without an account, while account owners log in with Google to receive and reply. Built with PHP & PostgreSQL (Supabase), PDO, Google OAuth, JavaScript, and TailwindCSS (created 2026-10-01). Messages and replies are publicly visible. Live: https://pseudonym.site — GitHub: https://github.com/AlhadiAzumi/pseudonym

@@ -245,6 +245,23 @@ export default function Project() {
 const projectList = [
   {
     index: 0,
+    imagePath: "/images/sakunode.png",
+    title: "Sakunode",
+    shortDescription: "A personal finance tracker with WhatsApp Cloud API webhooks and real-time cash flow visualization, powered by Supabase and Google OAuth.",
+    features: [
+      "WhatsApp Cloud API Webhook Integration",
+      "Real-Time Cash Flow Visualization Dashboard",
+      "Daily Income & Expense CRUD Management",
+      "Google OAuth & Supabase Auth with Row-Level Security",
+      "Responsive Desktop & Mobile Interface"
+    ],
+    tech: ["JavaScript", "Supabase", "PostgreSQL", "WhatsApp Cloud API", "Google OAuth", "Vercel"],
+    githubUrl: "https://github.com/AlhadiAzumi/Sakunode",
+    liveDemoUrl: "https://sakunode.web.id",
+    isPrivateRepo: false,
+  },
+  {
+    index: 1,
     imagePath: "/images/lostandfound.png",
     title: "Campus Lost and Found Portal",
     shortDescription: "A multi-campus lost and found management platform designed to let any university or institution deploy their own dedicated item reporting and recovery portal.",
@@ -262,7 +279,7 @@ const projectList = [
     isPrivateRepo: false,
   },
   {
-    index: 1,
+    index: 2,
     imagePath: "/images/datalearners.png",
     title: "DataLearners.xxv",
     shortDescription: "Official class portal web for TI 2B Politeknik Negeri Lhokseumawe, featuring student directory, academic assignments catalog, and class gallery.",
@@ -279,7 +296,7 @@ const projectList = [
     isPrivateRepo: false,
   },
   {
-    index: 2,
+    index: 3,
     imagePath: "/images/pseudonym.png",
     title: "Pseudonym",
     shortDescription: "A secret messaging app inspired by Secreto/NGL: anyone can send anonymous messages without an account, while account owners log in with Google to receive and reply to messages.",
@@ -291,7 +308,7 @@ const projectList = [
     isPrivateRepo: false,
   },
   {
-    index: 3,
+    index: 4,
     imagePath: "/images/cybertasker.jpg",
     title: "Cyber Tasker",
     shortDescription: "A task management application helping users organize work and activities in a structured manner.",
