@@ -113,21 +113,57 @@ const localizedGroups: { keywords: string[]; en: string[]; id: string[]; ms: str
     ]
   },
   {
-    keywords: ["experience", "pengalaman", "riwayat", "organisasi", "ukm", "komit", "osn", "juara", "achievement", "sertifikat", "sertifikasi", "certification", "dicoding", "btf", "c3sa", "mercor", "freecodecamp", "cyberwarfare", "cyber security", "blue team", "model mechanics", "python", "agents", "ipk", "gpa", "kuliah", "school", "education", "make it fest", "makeitfest", "hackathon", "sigap", "himatif"],
+    keywords: ["committee", "kepanitiaan", "panitia", "cyber day", "festival technology policy", "student sports week", "pekan olahraga", "pubdok", "sekretaris", "secretary"],
     en: [
-      "He studies Informatics Engineering at PNL with a GPA of 3.66 and won 1st place in OSN Informatics at Langsa city level (2024). His certifications include Certified Blue Team Fundamentals (BTF) and Certified Cyber Security Analyst (C3SA) from CyberWarFare Labs, Mercor's Mastering Model Mechanics and Introduction to Agents, freeCodeCamp's Scientific Computing with Python, and Dicoding's Learn Basic AI. He is also active in UKM Policy and KOMIT PNL.",
-      "Currently a student at Politeknik Negeri Lhokseumawe (GPA 3.66), OSN city-level champion in 2024, and active in campus organizations UKM Policy and KOMIT PNL. He also holds cybersecurity and AI certifications from CyberWarFare Labs, Mercor, freeCodeCamp, and Dicoding.",
-      "He also won 2nd place in the MAKE IT FEST III Mini Hackathon with Team Komitpnl, building SIGAP, a CCTV-based computer vision fall-detection system for real-time safety monitoring."
+      "In 2026, Alhadi served as Secretary of the Cyber Day organizing committee and as a PUBDOK member for Festival Technology Policy and PNL Student Sports Week. The FTP event took place September 18–20; the PNL Student Sports Week certificate does not specify an event date.",
+      "His committee roles were Cyber Day Secretary, FTP PUBDOK member, and PNL Student Sports Week PUBDOK member.",
+      "These are documented committee participation certificates, separate from his technical certifications."
     ],
     id: [
-      "Dia kuliah Teknik Informatika di PNL dengan IPK 3.66 dan meraih Juara 1 OSN Informatika tingkat Kota Langsa (2024). Sertifikasinya mencakup Certified Blue Team Fundamentals (BTF) dan Certified Cyber Security Analyst (C3SA) dari CyberWarFare Labs, Mastering Model Mechanics dan Introduction to Agents dari Mercor, Scientific Computing with Python dari freeCodeCamp, serta Learn Basic AI dari Dicoding Indonesia. Ia juga aktif di UKM Policy dan KOMIT PNL.",
-      "Saat ini mahasiswa Politeknik Negeri Lhokseumawe dengan IPK 3.66, juara OSN tingkat kota tahun 2024, dan aktif di UKM Policy serta KOMIT PNL. Dia juga punya sertifikasi keamanan siber dan AI dari CyberWarFare Labs, Mercor, freeCodeCamp, dan Dicoding.",
-      "Prestasi terbarunya: Juara 2 Mini Hackathon MAKE IT FEST III bersama Team Komitpnl lewat SIGAP, sistem deteksi jatuh berbasis CCTV dan computer vision."
+      "Pada 2026, Alhadi menjadi Sekretaris Pelaksana Cyber Day serta anggota PUBDOK Festival Technology Policy dan PNL Student Sports Week. FTP berlangsung pada 18–20 September; sertifikat Student Sports Week tidak mencantumkan tanggal acara.",
+      "Peran kepanitiaannya adalah Sekretaris Pelaksana Cyber Day, anggota PUBDOK FTP, dan anggota PUBDOK PNL Student Sports Week.",
+      "Ketiganya merupakan sertifikat partisipasi kepanitiaan, terpisah dari sertifikasi teknisnya."
     ],
     ms: [
-      "Dia belajar Kejuruteraan Sistem Maklumat di PNL dengan IPK 3.66 dan juara 1 OSN Informatika peringkat bandar Langsa (2024). Sijilnya termasuk Certified Blue Team Fundamentals (BTF) dan Certified Cyber Security Analyst (C3SA) dari CyberWarFare Labs, Mastering Model Mechanics dan Introduction to Agents dari Mercor, Scientific Computing with Python dari freeCodeCamp, serta Learn Basic AI dari Dicoding Indonesia. Dia juga aktif dalam UKM Policy dan KOMIT PNL.",
-      "Sekarang pelajar di Politeknik Negeri Lhokseumawe dengan IPK 3.66, juara OSN peringkat bandar pada 2024, dan aktif dalam UKM Policy serta KOMIT PNL. Dia juga mempunyai sijil keselamatan siber dan AI dari CyberWarFare Labs, Mercor, freeCodeCamp, dan Dicoding.",
-      "Beliau juga meraih tempat kedua Mini Hackathon MAKE IT FEST III bersama Team Komitpnl dengan SIGAP, sistem pengesanan jatuh berasaskan CCTV dan computer vision."
+      "Pada 2026, Alhadi menjadi Setiausaha Pelaksana Cyber Day serta ahli PUBDOK Festival Technology Policy dan PNL Student Sports Week. Acara FTP berlangsung pada 18–20 September; sijil Student Sports Week tidak menyatakan tarikh acara.",
+      "Peranan jawatankuasanya ialah Setiausaha Pelaksana Cyber Day, ahli PUBDOK FTP, dan ahli PUBDOK PNL Student Sports Week.",
+      "Ketiga-tiganya ialah sijil penyertaan jawatankuasa, berasingan daripada sijil teknikalnya."
+    ]
+  },
+  {
+    keywords: ["certification", "certifications", "certificate", "certificates", "sertifikat", "sertifikasi", "credential", "credentials", "btf", "c3sa", "mercor", "freecodecamp", "dicoding"],
+    en: [
+      "Alhadi's six technical certificates are BTF and C3SA (CyberWarFare Labs), Mastering Model Mechanics and Introduction to Agents (Mercor), Scientific Computing with Python (freeCodeCamp), and Learn Basic AI (Dicoding). He also has three separate committee participation certificates.",
+      "His technical credentials cover cybersecurity, AI, and Python. He also holds participation certificates for Cyber Day, Festival Technology Policy, and PNL Student Sports Week.",
+      "The portfolio lists six technical certifications, three committee participation certificates, and two awards."
+    ],
+    id: [
+      "Enam sertifikasi teknis Alhadi adalah BTF dan C3SA (CyberWarFare Labs), Mastering Model Mechanics dan Introduction to Agents (Mercor), Scientific Computing with Python (freeCodeCamp), serta Learn Basic AI (Dicoding). Ia juga memiliki tiga sertifikat kepanitiaan terpisah.",
+      "Sertifikasi teknisnya mencakup keamanan siber, AI, dan Python. Ia juga memiliki sertifikat partisipasi Cyber Day, Festival Technology Policy, dan PNL Student Sports Week.",
+      "Portofolio mencantumkan enam sertifikasi teknis, tiga sertifikat kepanitiaan, dan dua penghargaan."
+    ],
+    ms: [
+      "Enam sijil teknikal Alhadi ialah BTF dan C3SA (CyberWarFare Labs), Mastering Model Mechanics dan Introduction to Agents (Mercor), Scientific Computing with Python (freeCodeCamp), serta Learn Basic AI (Dicoding). Dia juga mempunyai tiga sijil penyertaan jawatankuasa.",
+      "Sijil teknikalnya merangkumi keselamatan siber, AI, dan Python. Dia juga mempunyai sijil penyertaan Cyber Day, Festival Technology Policy, dan PNL Student Sports Week.",
+      "Portofolio menyenaraikan enam sijil teknikal, tiga sijil jawatankuasa, dan dua anugerah."
+    ]
+  },
+  {
+    keywords: ["experience", "pengalaman", "riwayat", "organisasi", "organization", "ukm", "komit", "chairman", "ketua umum", "digihub", "networking", "cyber day", "festival technology policy", "student sports week", "pekan olahraga", "pubdok", "committee", "panitia", "sekretaris", "secretary", "osn", "juara", "achievement", "sertifikat", "sertifikasi", "certification", "dicoding", "btf", "c3sa", "mercor", "freecodecamp", "cyberwarfare", "cyber security", "blue team", "model mechanics", "python", "agents", "ipk", "gpa", "kuliah", "school", "education", "make it fest", "makeitfest", "hackathon", "sigap", "himatif"],
+    en: [
+      "Alhadi became Chairman of KOMIT PNL for 2026–2027 after serving as a Digihub Division Member from July to December 2026. He is also a Networking Division Member at UKM-POLICY PNL. His 2026 committee roles include Secretary for Cyber Day and PUBDOK member for Festival Technology Policy and PNL Student Sports Week.",
+      "His campus experience includes KOMIT PNL leadership, the Digihub Division, and networking at UKM-POLICY PNL. He also has three committee participation certificates: Cyber Day Secretary and PUBDOK roles for Festival Technology Policy and PNL Student Sports Week.",
+      "He won 2nd place in the MAKE IT FEST III Mini Hackathon with Team KOMIT PNL, building SIGAP, a CCTV-based computer vision fall-detection system. He is also KOMIT PNL's Chairman for 2026–2027."
+    ],
+    id: [
+      "Alhadi menjadi Ketua Umum KOMIT PNL periode 2026–2027 setelah menjadi anggota Divisi Digihub pada Juli–Desember 2026. Ia juga anggota Divisi Networking UKM-POLICY PNL. Pada 2026, ia menjadi Sekretaris Pelaksana Cyber Day serta anggota PUBDOK Festival Technology Policy dan PNL Student Sports Week.",
+      "Pengalaman organisasinya mencakup kepemimpinan di KOMIT PNL, Divisi Digihub, dan Divisi Networking UKM-POLICY PNL. Ia juga memiliki tiga sertifikat kepanitiaan: Sekretaris Pelaksana Cyber Day serta PUBDOK di Festival Technology Policy dan PNL Student Sports Week.",
+      "Alhadi meraih juara 2 Mini Hackathon MAKE IT FEST III bersama Team KOMIT PNL lewat SIGAP, sistem deteksi jatuh berbasis CCTV dan computer vision. Ia juga menjabat Ketua Umum KOMIT PNL periode 2026–2027."
+    ],
+    ms: [
+      "Alhadi menjadi Pengerusi KOMIT PNL bagi tempoh 2026–2027 selepas berkhidmat sebagai ahli Divisi Digihub dari Julai hingga Disember 2026. Dia juga ahli Divisi Networking UKM-POLICY PNL. Pada 2026, dia menjadi Setiausaha Pelaksana Cyber Day serta ahli PUBDOK untuk Festival Technology Policy dan PNL Student Sports Week.",
+      "Pengalaman organisasinya merangkumi kepimpinan KOMIT PNL, Divisi Digihub, dan Divisi Networking UKM-POLICY PNL. Dia juga mempunyai tiga sijil penyertaan jawatankuasa: Setiausaha Cyber Day dan ahli PUBDOK untuk Festival Technology Policy serta PNL Student Sports Week.",
+      "Alhadi meraih tempat kedua Mini Hackathon MAKE IT FEST III bersama Team KOMIT PNL melalui SIGAP, sistem pengesanan jatuh berasaskan CCTV dan computer vision. Dia juga Pengerusi KOMIT PNL bagi tempoh 2026–2027."
     ]
   },
   {
@@ -345,16 +381,16 @@ function getFallbackReply(input: string, history: HistoryEntry[] = []) {
         "Salah satu pencapaian Alhadi adalah Juara 1 OSN Informatika tingkat Kota Langsa jenjang SMA/MA tahun 2024. Prestasi ini jadi bukti ketertarikannya pada informatika sudah lama tumbuh.",
         "Ada nih! Alhadi meraih juara pertama OSN Informatika tingkat Kota Langsa pada 2024, saat jenjang SMA/MA. Medali boleh nggak kelihatan di chat, tapi prestasinya tercatat 😄",
         "Prestasi yang tercatat: Juara 1 OSN Informatika tingkat Kota Langsa pada 2024. Itu menunjukkan kemampuan problem solving dan minat Alhadi di bidang informatika sejak SMA.",
-        "Ada juga Juara 2 Mini Hackathon MAKE IT FEST III bersama Team Komitpnl. Mereka membuat SIGAP, sistem deteksi jatuh berbasis CCTV dan computer vision; acaranya diselenggarakan HIMATIF Universitas Samudra pada 3 November 2026.",
+        "Ada juga Juara 2 Mini Hackathon MAKE IT FEST III bersama Team KOMIT PNL. Mereka membuat SIGAP, sistem deteksi jatuh berbasis CCTV dan computer vision; acaranya diselenggarakan HIMATIF Universitas Samudra pada 3 November 2026.",
       ]
     },
     {
-      keywords: ["sertifikat", "sertifikasi", "dicoding", "belajar dasar ai", "artificial intelligence", "btf", "c3sa", "mercor", "freecodecamp", "cyberwarfare", "cyber security", "blue team", "model mechanics", "python", "agents"],
+      keywords: ["sertifikat", "sertifikasi", "kepanitiaan", "panitia", "committee", "cyber day", "festival technology policy", "student sports week", "pekan olahraga", "pubdok", "sekretaris", "dicoding", "belajar dasar ai", "artificial intelligence", "btf", "c3sa", "mercor", "freecodecamp", "cyberwarfare", "cyber security", "blue team", "model mechanics", "python", "agents"],
       responses: [
-        "Sertifikasi Alhadi cukup beragam: Certified Blue Team Fundamentals (BTF) dan Certified Cyber Security Analyst (C3SA) dari CyberWarFare Labs (Nov 2026), Mastering Model Mechanics dan Introduction to Agents dari Mercor (Okt 2026), Scientific Computing with Python dari freeCodeCamp (Jun 2026), serta Learn Basic AI dari Dicoding Indonesia (Feb 2026). Semua tanggal itu adalah tanggal diterbitkan dan sertifikatnya berlaku permanen (tidak ada masa kedaluwarsa).",
-        "Di bidang keamanan siber, Alhadi punya BTF dan C3SA dari CyberWarFare Labs. Di bidang AI, ada Mastering Model Mechanics serta Introduction to Agents dari Mercor, ditambah Learn Basic AI dari Dicoding. Untuk Python, ia menyelesaikan Scientific Computing with Python dari freeCodeCamp.",
-        "Alhadi memegang beberapa sertifikat: BTF dan C3SA (CyberWarFare Labs), Mastering Model Mechanics dan Introduction to Agents (Mercor), Scientific Computing with Python (freeCodeCamp), dan Learn Basic AI (Dicoding). Semuanya bisa dilihat di bagian Certifications & Awards pada portfolio.",
-        "Total ada 6 sertifikasi plus 2 prestasi: Juara 1 OSN Informatika dan Juara 2 Mini Hackathon MAKE IT FEST III. Detail seperti ID kredensial dan keahliannya ada di section Certifications & Awards."
+        "Alhadi memiliki enam sertifikasi teknis: BTF, C3SA, Mastering Model Mechanics, Introduction to Agents, Scientific Computing with Python, dan Learn Basic AI. Ia juga memiliki tiga sertifikat kepanitiaan: Sekretaris Pelaksana Cyber Day serta PUBDOK di Festival Technology Policy dan PNL Student Sports Week.",
+        "Di bidang keamanan siber, Alhadi punya BTF dan C3SA; di bidang AI, dua sertifikat dari Mercor dan Learn Basic AI; serta Scientific Computing with Python. Untuk kepanitiaan, ia menjadi Sekretaris Pelaksana Cyber Day dan anggota PUBDOK di Festival Technology Policy serta PNL Student Sports Week.",
+        "Selain enam sertifikasi teknis, Alhadi memiliki tiga sertifikat partisipasi kepanitiaan: Cyber Day 2026, Festival Technology Policy, dan PNL Student Sports Week. Semuanya tercantum di bagian Certifications & Awards.",
+        "Total ada enam sertifikasi teknis, tiga sertifikat kepanitiaan, dan dua penghargaan: Juara 1 OSN Informatika serta Juara 2 Mini Hackathon MAKE IT FEST III."
       ]
     },
     {
@@ -489,9 +525,9 @@ function getFallbackReply(input: string, history: HistoryEntry[] = []) {
     {
       keywords: ["pengalaman", "riwayat", "exp", "cv", "portfolio", "resume", "curriculum vitae", "background"],
       responses: [
-        "Alhadi punya pengalaman di bidang teknologi informasi serta organisasi seperti UKM Policy di Politeknik Negeri Lhokseumawe. Itu bikin vibe-nya makin matang dan siap berkembang.",
-        "Pengalaman Alhadi mencakup dunia organisasi, teknologi open-source, dan pengembangan aplikasi berbasis web. Bener-bener punya banyak pengalaman yang relevan.",
-        "Alhadi aktif di bidang teknologi dan organisasi, dengan fokus pada sistem operasi Linux, open source, dan pengembangan aplikasi. Gak cuma teori, tapi juga praktek."
+        "Alhadi menjadi Ketua Umum KOMIT PNL periode 2026–2027 setelah menjadi anggota Divisi Digihub pada Juli–Desember 2026. Ia juga anggota Divisi Networking UKM-POLICY PNL.",
+        "Pengalaman organisasinya mencakup kepemimpinan di KOMIT PNL, Divisi Digihub, dan Divisi Networking UKM-POLICY PNL, serta kepanitiaan Cyber Day, Festival Technology Policy, dan PNL Student Sports Week.",
+        "Alhadi aktif berorganisasi di KOMIT PNL dan UKM-POLICY PNL. Ia pernah menjadi Sekretaris Pelaksana Cyber Day dan anggota PUBDOK di dua acara kampus pada 2026."
       ]
     },
     {
@@ -605,8 +641,9 @@ Multilingual Behavior & Conversation Style:
 Portfolio facts about Alhadi:
 - Alhadi Azumi is an Informatics Engineering student at Politeknik Negeri Lhokseumawe (PNL), originally from Langsa, with a GPA of 3.66. Previous school: SMA 3 Langsa.
 - Tech stack: React, Next.js, Tailwind CSS, HTML/CSS, Framer Motion, Node.js, Express.js, Go/Fiber, Laravel, TypeScript, JavaScript, MySQL, PostgreSQL, MongoDB, Supabase, Prisma, Google OAuth, WhatsApp Cloud API, Vercel, Git, GitHub, Docker, Linux, Nginx, and Postman.
-- Organizational roles: UKM Policy PNL (Networking Division) and KOMIT PNL (Digihub Division), both 2026.
-- Achievements: 1st place in OSN Informatics at Langsa city level (SMA/MA track, 2024). 2nd place in the MAKE IT FEST III Mini Hackathon (HIMATIF, Faculty of Science and Technology, Universitas Samudra, Nov 3 2026) with Team Komitpnl, building SIGAP, a CCTV-based computer vision fall-detection system for real-time safety monitoring and faster emergency response.
+- Organizational roles: At KOMIT PNL (Komunitas Mahasiswa Teknik Informatika dan Teknologi), Alhadi was a Digihub Division Member from July to December 2026 and became Chairman for the 2026–2027 term in December 2026. At UKM-POLICY PNL, he is a Networking Division Member from April 2026 to the present.
+- Committee experience: Secretary of the Cyber Day 2026 organizing committee (event date: October 24, 2026); PUBDOK committee member for Festival Technology Policy (event dates: September 18–20, 2026; certificate issued September 21, 2026); and PUBDOK committee member for PNL Student Sports Week in 2026 (the certificate does not specify an event date).
+- Achievements: 1st place in OSN Informatics at Langsa city level (SMA/MA track, 2024). 2nd place in the MAKE IT FEST III Mini Hackathon (HIMATIF, Faculty of Science and Technology, Universitas Samudra, Nov 3 2026) with Team KOMIT PNL, building SIGAP, a CCTV-based computer vision fall-detection system for real-time safety monitoring and faster emergency response.
 - Certifications:
   - Certified Blue Team Fundamentals (BTF) — CyberWarFare Labs, Nov 2026. Credential ID: 6af470cc5415119b914540995. Skills: Security Operations, Cyber Threat Hunting (CTH).
   - Certified Cyber Security Analyst (C3SA) — CyberWarFare Labs, Nov 2026. Credential ID: C3SA-6af47553415119b91453ff0f. Skills: Threat Detection, Network Security.
@@ -614,7 +651,8 @@ Portfolio facts about Alhadi:
   - Introduction to Agents — Mercor, Oct 2026. Credential ID: MRC-2026-6TS44Z4D. Skills: AI Agents, Artificial Intelligence.
   - Scientific Computing with Python — freeCodeCamp, Jun 2026. Credential ID: alhadiazumi-pyv9. Skills: Python, Computer Science.
   - Learn Basic AI — Dicoding Indonesia, Feb 2026. Credential ID: JMZVOGRJ3XN9. Skills: Machine Learning, Artificial Intelligence.
-- IMPORTANT: All certification dates above are ISSUE dates, not expiry dates. These certificates never expire and are permanent. Never say "valid until", "berlaku sampai", or invent any expiry/validity date.
+- Committee participation certificates (separate from technical certifications): Cyber Day 2026 (Secretary); Festival Technology Policy (PUBDOK); and PNL Student Sports Week 2026 (PUBDOK).
+- IMPORTANT: Technical certification dates above are issue dates, not expiry dates. Do not invent expiry dates or claim an expiration date.
 - Projects (5 total):
   - Sakunode (formerly SakuFlow) — a full-stack personal finance tracker and real-time cash flow visualization platform. Users log income/expenses through WhatsApp messages processed by Meta WhatsApp Cloud API webhooks, synced to Supabase (PostgreSQL) with row-level security, and visualized on an interactive dashboard with daily/monthly trends and category breakdowns. Features: WhatsApp Cloud API webhook integration, real-time cash flow dashboard, full CRUD for income/expenses, Google OAuth + Supabase Auth, responsive UI. Built with JavaScript, Supabase, WhatsApp Cloud API, Google OAuth 2.0, deployed on Vercel with custom domain. Solo Full-Stack Developer, live/active. Live: https://sakunode.web.id — GitHub: https://github.com/AlhadiAzumi/Sakunode
   - Campus Lost and Found Portal — a multi-campus lost and found management platform letting any university/institution deploy its own item reporting and recovery portal. Built with PHP, Laravel, PostgreSQL, Supabase, TailwindCSS, and JavaScript (created 2026-10-30). Features: multi-campus & modular institution setup, interactive lost & found item catalog, online reporting form, item recovery status tracking (Active, Returned, Verified), and campus security officer verification workflow. Live: https://campuslostandfound.web.id — GitHub: https://github.com/AlhadiAzumi/Lost-Found
