@@ -9,7 +9,7 @@ interface CertificationItem {
   title: string
   issuer: string
   date?: string
-  type: "Certification" | "Award"
+  type: "Certification" | "Award" | "Participation"
   credentialUrl?: string
   credentialId?: string
   description?: string
@@ -19,13 +19,46 @@ interface CertificationItem {
 
 const certifications: CertificationItem[] = [
   {
+    id: 11,
+    title: "Organizing Committee Secretary - Cyber Day 2026",
+    issuer: "Cyber Day 2026 Organizing Committee, UKM-POLICY PNL",
+    date: "Oct 24, 2026",
+    type: "Participation",
+    credentialId: "032/PANPEL/CYBER-DAY/UKM-POLICY/X/2026",
+    description: "Served as Secretary of the Cyber Day 2026 organizing committee.",
+    image: "/certificate/sertifikat-cyber-day.jpg",
+    skills: ["Teamwork", "Event Coordination", "Administrative Support"],
+  },
+  {
+    id: 10,
+    title: "PUBDOK Committee Member - Festival Technology Policy (FTP) 2026",
+    issuer: "Festival Technology Policy Organizing Committee, UKM-POLICY PNL",
+    date: "Sep 21, 2026",
+    type: "Participation",
+    credentialId: "8934/DST/PL20/DT.01.01/2026",
+    description: "Served on the PUBDOK committee for Festival Technology Policy 2026.",
+    image: "/certificate/sertifikat-ftp.jpg",
+    skills: ["Teamwork", "Event Support", "Publication & Documentation"],
+  },
+  {
+    id: 9,
+    title: "PUBDOK Committee Member - PNL Student Sports Week 2026",
+    issuer: "PNL Student Sports Week 2026 Organizing Committee, Lhokseumawe State Polytechnic",
+    date: "2026",
+    type: "Participation",
+    credentialId: "9078/DST/PL20/DT.01.00/2026",
+    description: "Served on the PUBDOK committee for PNL Student Sports Week 2026.",
+    image: "/certificate/sertifikat-pom-alhadi.jpg",
+    skills: ["Teamwork", "Event Support", "Publication & Documentation"],
+  },
+  {
     id: 1,
     title: "2nd Place - MAKE IT FEST III Mini Hackathon",
-    issuer: "Himpunan Mahasiswa Informatika (HIMATIF), Universitas Samudra",
+    issuer: "Informatics Student Association (HIMATIF), Samudra University",
     date: "Nov 2026",
     type: "Award",
     description:
-      "Juara 2 Mini Hackathon MAKE IT FEST III bersama Team Komitpnl dengan tema \"HACK THE REAL WORLD: Turning Real Problems into Digital Solutions\". Tim membangun SIGAP, sistem deteksi jatuh berbasis CCTV dan computer vision untuk monitoring keselamatan real-time serta respons darurat yang lebih cepat.",
+      "Second place in the MAKE IT FEST III Mini Hackathon with Team KOMIT PNL. Under the theme \"HACK THE REAL WORLD: Turning Real Problems into Digital Solutions,\" the team built SIGAP, a CCTV-based fall detection system using computer vision for real-time safety monitoring and faster emergency response.",
     image: "/certificate/sertifikat-juara2-makeitfest.png",
     skills: ["Computer Vision", "Artificial Intelligence (AI)", "Software Engineering"],
   },
@@ -83,7 +116,7 @@ const certifications: CertificationItem[] = [
     date: "Jun 2026",
     type: "Certification",
     credentialId: "alhadiazumi-pyv9",
-    description: "Sertifikasi komputasi sains menggunakan Python dari freeCodeCamp.",
+    description: "Certificate in scientific computing with Python from freeCodeCamp.",
     image: "/certificate/sertifikat-python.png",
     skills: ["Python", "Computer Science"],
   },
@@ -94,17 +127,17 @@ const certifications: CertificationItem[] = [
     date: "Feb 2026",
     type: "Certification",
     credentialId: "JMZVOGRJ3XN9",
-    description: "Sertifikasi dasar-dasar Artificial Intelligence dari Dicoding Indonesia.",
+    description: "Certificate in Artificial Intelligence fundamentals from Dicoding Indonesia.",
     image: "/certificate/sertifikat-basic-ai.jpg",
     skills: ["Machine Learning", "Artificial Intelligence (AI)"],
   },
   {
     id: 8,
     title: "1st Place - National Science Olympiad (OSN) in Informatics",
-    issuer: "Kementerian Pendidikan dan Kebudayaan (Ministry of Education and Culture Republic of Indonesia)",
+    issuer: "Ministry of Education and Culture of the Republic of Indonesia",
     date: "Apr 2024",
     type: "Award",
-    description: "Sertifikat kemenangan juara 1 OSN Informatika tingkat Kota Langsa.",
+    description: "First place in the Informatics National Science Olympiad (OSN) at the Langsa City level.",
     image: "/certificate/sertifikat-osn.jpg",
     skills: ["Analytical Skills", "Problem Solving"],
   },
@@ -115,6 +148,14 @@ function CertificateIcon({ type }: { type: CertificationItem["type"] }) {
     return (
       <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 21h8m-4-4v4m-5.5-9.5a5.5 5.5 0 1111 0 5.5 5.5 0 01-11 0zM7 21l1.5-5m10 5l-1.5-5" />
+      </svg>
+    )
+  }
+
+  if (type === "Participation") {
+    return (
+      <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2m16-13a4 4 0 010 8m4 5v-2a4 4 0 00-3-3.87M9 11a4 4 0 100-8 4 4 0 000 8z" />
       </svg>
     )
   }
