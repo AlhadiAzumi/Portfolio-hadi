@@ -192,13 +192,20 @@ export default function Certifications() {
   const visibleCount = baseCount + extraPages * step
   const visibleCertifications = certifications.slice(0, visibleCount)
   const hasMore = visibleCount < certifications.length
+  const certificateCount = certifications.filter((cert) => cert.type !== "Award").length
+  const awardCount = certifications.filter((cert) => cert.type === "Award").length
 
   return (
     <section id="certifications" className="w-full max-w-7xl mx-auto py-24 md:py-32 cursor-default bg-background relative border-t border-text-secondary/10">
       <FadeDown>
         <div className="max-w-7xl mx-auto px-6 md:px-12 mb-16 md:mb-24 w-full text-left">
           <h2 className="text-sm font-bold tracking-[0.2em] text-text-secondary uppercase mb-4">Credentials & Recognition</h2>
-          <h3 className="text-4xl md:text-5xl lg:text-6xl font-black text-text-primary tracking-tighter">Certifications & Awards</h3>
+          <div className="flex flex-wrap items-center gap-4">
+            <h3 className="text-4xl md:text-5xl lg:text-6xl font-black text-text-primary tracking-tighter">Certifications & Awards</h3>
+            <span className="inline-flex items-center gap-2 rounded-full border border-text-secondary/15 bg-thirdary/20 px-3 py-1.5 text-xs font-bold tracking-wider text-text-secondary uppercase">
+              {certificateCount} Certificates <span aria-hidden="true">·</span> {awardCount} Awards
+            </span>
+          </div>
         </div>
       </FadeDown>
 

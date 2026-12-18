@@ -63,7 +63,7 @@ export default function Hero() {
             </div>
 
             <div className="max-w-xl mt-4">
-              <p className="text-text-secondary text-base md:text-lg leading-relaxed font-medium">Hello! I love coding and experimenting with new ideas. For me, every line of code is a way to create something useful and meaningful in the digital world.</p>
+              <p className="text-text-secondary text-base md:text-lg leading-relaxed font-medium">Hello! I’m an Informatics Engineering student focused on building practical digital solutions. Through hands-on projects, I explore new technologies and turn ideas into useful experiences.</p>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 mt-8">
