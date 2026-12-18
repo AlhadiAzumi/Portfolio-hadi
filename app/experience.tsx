@@ -14,6 +14,14 @@ interface ExperienceItem {
 
 const experiences: ExperienceItem[] = [
   {
+    id: 3,
+    company: "Komit PNL",
+    role: "Chairman (Ketua Umum)",
+    date: "Dec 2026 - Present",
+    description: "Elected as Chairman of KOMIT PNL (Komunitas Mahasiswa Teknik Informatika dan Teknologi) for the 2026–2027 period. Leading the organization alongside the Vice Chairman and Executive Board (BPH) to set strategic direction, oversee program execution, strengthen cross-division collaboration, and foster a supportive and impactful community for Informatics Engineering students at Politeknik Negeri Lhokseumawe.",
+    skills: ["Leadership", "Organizational Leadership"],
+  },
+  {
     id: 1,
     company: "Komit PNL",
     role: "Digihub Division Member",
@@ -56,17 +64,21 @@ export default function Experience() {
         </div>
       </FadeDown>
 
-      <div className="max-w-7xl mx-auto px-6 md:px-12 relative group/list flex flex-col">
-        {experiences.map((exp, index) => {
-          return (
-            <motion.div key={exp.id} initial={{ opacity: 0, y: 40, filter: "blur(5px)" }} whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }} viewport={{ once: true, margin: "-100px" }} transition={{ duration: 0.8, delay: index * 0.1 }} className="group/item relative grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-8 p-6 md:p-8 -mx-6 md:-mx-8 rounded-2xl transition-all duration-500 hover:!opacity-100 hover:!blur-none group-hover/list:opacity-40 group-hover/list:blur-[2px] hover:bg-text-secondary/5 hover:shadow-lg border border-transparent hover:border-text-secondary/10">
+      <div className="max-w-7xl mx-auto px-6 md:px-12 relative group/list flex flex-col gap-6">
+        {experiences.map((exp, index) => (
+          <motion.div key={exp.id} initial={{ opacity: 0, y: 40, filter: "blur(5px)" }} whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }} viewport={{ once: true, margin: "-100px" }} transition={{ duration: 0.8, delay: index * 0.1 }} className="group/item relative grid grid-cols-[24px_minmax(0,1fr)] gap-4 p-6 md:p-8 rounded-2xl transition-all duration-500 hover:!opacity-100 hover:!blur-none group-hover/list:opacity-40 group-hover/list:blur-[2px] hover:bg-text-secondary/5 hover:shadow-lg border border-transparent hover:border-text-secondary/10">
+            {index < experiences.length - 1 && (
+              <span aria-hidden="true" className="absolute left-9 md:left-11 top-[34px] md:top-[42px] bottom-[-58px] md:bottom-[-66px] w-px bg-text-secondary/25" />
+            )}
+            <div className="relative z-10 flex justify-center pt-1">
+              <span aria-hidden="true" className="h-3 w-3 rounded-full border-[3px] border-text-secondary/50 bg-background" />
+            </div>
 
-              {/* Left Column: Date */}
+            <div className="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-8">
               <div className="md:col-span-1 pt-1 md:pt-2">
                 <span className="text-xs font-bold tracking-widest text-text-secondary uppercase">{exp.date}</span>
               </div>
 
-              {/* Right Column: Details */}
               <div className="md:col-span-3 flex flex-col">
                 <h4 className="text-2xl font-bold text-text-primary tracking-tight mb-1 group-hover/item:text-text-primary transition-colors">{exp.role}</h4>
                 <h5 className="text-sm font-bold text-text-secondary tracking-wide uppercase mb-6">{exp.company}</h5>
@@ -81,9 +93,9 @@ export default function Experience() {
                   ))}
                 </div>
               </div>
-            </motion.div>
-          )
-        })}
+            </div>
+          </motion.div>
+        ))}
       </div>
     </section>
   )
