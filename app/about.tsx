@@ -42,7 +42,7 @@ export default function About() {
               <div className="flex flex-col">
                 <Fade>
                   <h4 className="text-lg md:text-xl font-bold text-text-primary mb-4 flex items-center border-b border-text-secondary/20 pb-4">Who Am I</h4>
-                  <p className="text-base text-text-secondary leading-relaxed font-medium">I am a full stack developer experienced in designing and building web applications with Node.js, Express.js, Laravel, React, Next.js, TypeScript, Prisma, and MySQL. I am skilled in building REST APIs, integrating third-party services, and building automation systems.</p>
+                  <p className="text-base text-text-secondary leading-relaxed font-medium">I am a full stack developer experienced in designing and building web applications with React, Next.js, Laravel, PHP, Node.js, TypeScript, JavaScript, Supabase, PostgreSQL, and MySQL. I am skilled in building REST APIs, integrating authentication and third-party services, and creating practical automation systems.</p>
                 </Fade>
               </div>
               

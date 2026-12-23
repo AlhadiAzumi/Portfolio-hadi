@@ -1,4 +1,5 @@
 "use client"
+import Image from "next/image"
 import FadeDown from "@/components/animations/FadeDown"
 import FadeUp from "@/components/animations/FadeUp"
 
@@ -30,7 +31,7 @@ export default function TechStack() {
                         tech.svg.startsWith("<") ? (
                           <div className="w-full h-full" dangerouslySetInnerHTML={{ __html: tech.svg }} />
                         ) : (
-                          <img src={tech.svg} alt={tech.name} className="w-full h-full tech-icon-img" />
+                          <Image src={tech.svg} alt={tech.name} width={48} height={48} className="w-full h-full tech-icon-img" />
                         )
                       ) : (
                         <div className="w-full h-full flex items-center justify-center font-bold text-xl bg-thirdary/50 rounded-lg">{tech.name.charAt(0)}</div>
@@ -56,6 +57,7 @@ const techCategories = [
       { name: "React.js", svg: "./icons/react.svg" },
       { name: "Next.js", svg: "./icons/nextjs.svg" },
       { name: "TypeScript", svg: "./icons/typescript.svg" },
+      { name: "JavaScript", svg: null },
       { name: "Tailwind CSS", svg: "./icons/tailwindcss.svg" },
       { name: "Framer Motion", svg: "./icons/framermotion.svg" },
       { name: "HTML5", svg: "./icons/html.svg" },
@@ -64,23 +66,35 @@ const techCategories = [
   },
   {
     title: "Backend",
-    description: "Server-side technologies and frameworks.",
+    description: "Server-side development, APIs, and application frameworks.",
     technologies: [
       { name: "Node.js", svg: "./icons/nodejs.svg" },
       { name: "Express", svg: "./icons/express.svg" },
+      { name: "PHP", svg: null },
+      { name: "Laravel", svg: "./icons/laravel.svg" },
       { name: "Go", svg: "./icons/go.svg" },
       { name: "Fiber", svg: "./icons/fiber.svg" },
-      { name: "Laravel", svg: "./icons/laravel.svg" },
     ],
   },
   {
     title: "Databases & ORM",
-    description: "Database management systems and Object-Relational Mappers.",
+    description: "Data storage, authentication, and database tooling.",
     technologies: [
+      { name: "Supabase", svg: null },
       { name: "MySQL", svg: "./icons/mysql.svg" },
       { name: "PostgreSQL", svg: "./icons/postgresql.svg" },
       { name: "MongoDB", svg: "./icons/mongodb.svg" },
       { name: "Prisma", svg: "./icons/prisma.svg" },
+    ],
+  },
+  {
+    title: "Platforms & Integrations",
+    description: "Cloud platforms, authentication, and third-party services.",
+    technologies: [
+      { name: "Vercel", svg: null },
+      { name: "Google OAuth", svg: null },
+      { name: "WhatsApp Cloud API", svg: null },
+      { name: "Python", svg: null },
     ],
   },
   {

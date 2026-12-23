@@ -19,6 +19,7 @@ Check out the live website here: **[]()**
 - **Language**: [TypeScript](https://www.typescriptlang.org/)
 - **Styling**: [Tailwind CSS](https://tailwindcss.com/)
 - **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Full-Stack Technologies**: React, PHP, Laravel, JavaScript, Node.js, Supabase, PostgreSQL, Google OAuth, and WhatsApp Cloud API
 
 ## 💻 Getting Started
 
